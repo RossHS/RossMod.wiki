@@ -33,6 +33,8 @@
 
 ## Blue
 
+<img src="https://user-images.githubusercontent.com/30704653/50674823-b38b4400-0ffa-11e9-9aa1-b5d57d31e419.png" width="200">
+<img src="https://user-images.githubusercontent.com/30704653/50674824-b38b4400-0ffa-11e9-866a-aee77b1a87fa.png" width="200">
 <img src="https://user-images.githubusercontent.com/30704653/48912753-7b370880-ee87-11e8-98f6-fed7834c1014.png" width="200">
 <img src="https://user-images.githubusercontent.com/30704653/48912754-7b370880-ee87-11e8-8897-caa8a9e1958f.png" width="200">
 <img src="https://user-images.githubusercontent.com/30704653/48912757-7d996280-ee87-11e8-83b5-479478eb9997.png" width="200">
